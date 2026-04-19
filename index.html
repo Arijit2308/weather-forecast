@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Weather UI</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+<div class="app">
+
+  <!-- Header -->
+  <div class="top">
+	<div id = "name-btn">
+		<h2 class="title">Weather forecast</h2>
+		
+		<label class="theme-switch">
+		  <input type="checkbox">
+		  <span class="slider"></span>
+		</label>
+	</div>
+
+    <div class="search">
+      <input id = "input" type="text" placeholder="Search city">
+      <button id = "inp-btn">Search</button>
+    </div>
+
+	<div class="loc"><i class="fa-solid fa-location-dot" id = "loc-icon"></i>
+		<div id = "cityName">London, GB</div>
+	</div>
+  </div>
+
+  <!-- Days -->
+  <div class="days">
+    <div class="day active">Today 13°</div>
+    <div class="day">Mon 15°</div>
+    <div class="day">Tue 18°</div>
+    <div class="day">Wed 19°</div>
+    <div class="day">Thu 21°</div>
+    <div class="day">Fri 21°</div>
+    <div class="day">Sat 20°</div>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <div class="left">
+
+      <div class="overlay">
+			<div class="time" id = "timeInt">6:13 PM</div>
+			<h1 class="temp" id = "temperature">12°</h1>
+			<p class="desc">Overcast Clouds</p>
+			<span class="feel" id = "feeling">Feels like 11°</span>
+      </div>
+
+      <div class="grid">
+        <div><span>Wind</span><b id = "wind">8 m/s</b></div>
+        <div><span>Humidity</span><b id = "humidity">42%</b></div>
+        <div><span>Visibility</span><b id = "visible">10 km</b></div>
+        <div><span>Pressure</span><b id = "pressure">1020 hPa</b></div>
+        <div><span>UV Index</span><b id = "uv">0</b></div>
+        <div><span>Dew Point</span><b id = "dew">0°C</b></div>
+      </div>
+
+    </div>
+
+    <!-- Cards -->
+    <div class="right">
+      <h4>Hourly forecast</h4>
+
+      <div class="chart">
+        <div class="line"></div>
+      </div>
+
+      <div class="hours">
+        <div class="h">6p<br>12°</div>
+        <div class="h">7p<br>12°</div>
+        <div class="h">8p<br>12°</div>
+        <div class="h">9p<br>10°</div>
+        <div class="h">10p<br>9°</div>
+        <div class="h">11p<br>8°</div>
+        <div class="h">12a<br>7°</div>
+        <div class="h">1a<br>6°</div>
+        <div class="h">2a<br>6°</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="bottom">
+
+    <div class="map">
+		<iframe id="mapFrame"></iframe>
+	</div>
+
+    <div class="rain">
+		<div class="sun">
+		  <h4>Sunrise And Sunset</h4>
+		  
+		  <div class="sun-mt">
+			<div>
+			  <span>Sunrise</span>
+			  <strong>6:12 AM</strong>
+			</div>
+
+			<div>
+			  <span>Sunset</span>
+			  <strong>7:45 PM</strong>
+			</div>
+		  </div>
+
+		  <div class="sun-end">
+			Day length: 13h 33m
+		  </div>
+		</div>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

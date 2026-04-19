@@ -31,7 +31,7 @@ A responsive weather forecasting web application that provides real-time weather
 1. Clone the repository
 
 ```bash
-git clone https://github.com/Arijit2308/weather_forecast.git
+git clone https://github.com/Arijit2308/weather-forecast.git
 ```
 
 2. Navigate to the project directory
